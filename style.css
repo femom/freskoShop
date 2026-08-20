@@ -1,0 +1,150 @@
+:root {
+  --bleu: #3b82f6;
+  --vert: #10b981;
+  --rouge: #ef4444;
+  --texte-clair: #6b7280;
+  --fond-clair: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background: #1f2937;
+  padding: 20px;
+}
+
+.entete {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.entete h1 {
+  font-size: 32px;
+  color: whitesmoke;
+  margin-bottom: 10px;
+}
+
+.sous-titre {
+  color: var(--texte-clair);
+  font-size: 16px;
+}
+
+.carte {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto 24px auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.466);
+  border: 1px solid rgba(0, 0, 0, 0.39);
+}
+
+.barre-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.barre-filtres button {
+  padding: 8px 16px;
+  border: 1px solid var(--bleu);
+  border-radius: 999px;
+  background-color: white;
+  color: var(--bleu);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.barre-filtres input {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.synthese {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--fond-clair);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.grille-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.carte-produit {
+  position: relative;
+  background-color: var(--fond-clair);
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid #08080836;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.carte-produit:hover {
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+.nom-produit {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.categorie-produit {
+  color: var(--texte-clair);
+  font-size: 13px;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+}
+
+.prix-produit {
+  font-weight: 700;
+  color: var(--vert);
+}
+
+.prix-barre {
+  text-decoration: line-through;
+  color: var(--texte-clair);
+  font-weight: 400;
+  margin-right: 6px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  color: white;
+}
+
+.badge-rupture {
+  background-color: var(--rouge);
+}
+
+.badge-promo {
+  background-color: var(--vert);
+}
+
+.pied {
+  text-align: center;
+  color: var(--texte-clair);
+  margin-top: 40px;
+  font-size: 14px;
+}
